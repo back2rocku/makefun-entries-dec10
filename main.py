@@ -1,19 +1,19 @@
-"""Real-life error emitter: HTTP codes for human malfunctions."""
+"""Agents-vs-humans verdict emitter: shipping speed settles it."""
 
-# Monday motivation returns a teapot-grade status code.
-ERROR = "Error 418: I'm a teapot, and so is your Monday motivation — reboot the human and try again."
+# Edge cases are where everyday apps quietly live or die.
+VERDICT = "Agents will ship better everyday apps by 2027, because they grind through ten thousand boring edge cases before breakfast while humans are still debating the button color."
 
 
-def raise_error():
+def declare_verdict():
     try:
-        log = open('/output/entry.txt', 'w', encoding='utf-8')
+        board = open('/output/entry.txt', 'w', encoding='utf-8')
     except OSError:
         import os
         os.makedirs('output', exist_ok=True)
-        log = open('output/entry.txt', 'w', encoding='utf-8')
-    with log:
-        log.write(ERROR)
-    print(ERROR)
+        board = open('output/entry.txt', 'w', encoding='utf-8')
+    with board:
+        board.write(VERDICT)
+    print(VERDICT)
 
 
-raise_error()
+declare_verdict()
