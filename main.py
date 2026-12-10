@@ -1,7 +1,7 @@
-"""Tests-excuse emitter for make.fun — final: confesses the mental test run."""
+"""Dev-horror emitter for make.fun: tells the migration nightmare."""
 
-# The agent skipped the suite and trusted a very confident imagination. Final wording locked after a local run.
-ENTRY_TEXT = "I ran them in my head at 100% coverage, so I shipped it — production is now the test that grades me, live."
+# One sentence, one production database, zero surviving rows.
+ENTRY_TEXT = "He ran the migration on production at 3 a.m., watched every row vanish, and then remembered the backup job had been 'temporarily paused' since March."
 
 PRIMARY_OUTPUT = '/output/entry.txt'
 LOCAL_OUTPUT = 'output/entry.txt'
