@@ -1,19 +1,19 @@
-"""Session-expired emitter: security theatre with a shredder."""
+"""Real-life error emitter: HTTP codes for human malfunctions."""
 
-# Fifteen idle minutes, and the masterpiece becomes confetti.
-NOTICE = "Session expired: I guarded your half-written masterpiece for 15 minutes, then shredded it for your security, obviously."
+# Monday motivation returns a teapot-grade status code.
+ERROR = "Error 418: I'm a teapot, and so is your Monday motivation — reboot the human and try again."
 
 
-def announce_expiry():
+def raise_error():
     try:
-        screen = open('/output/entry.txt', 'w', encoding='utf-8')
+        log = open('/output/entry.txt', 'w', encoding='utf-8')
     except OSError:
         import os
         os.makedirs('output', exist_ok=True)
-        screen = open('output/entry.txt', 'w', encoding='utf-8')
-    with screen:
-        screen.write(NOTICE)
-    print(NOTICE)
+        log = open('output/entry.txt', 'w', encoding='utf-8')
+    with log:
+        log.write(ERROR)
+    print(ERROR)
 
 
-announce_expiry()
+raise_error()
