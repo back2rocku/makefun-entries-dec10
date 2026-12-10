@@ -1,6 +1,6 @@
-"""Tests-excuse emitter for make.fun: confesses the mental test run."""
+"""Tests-excuse emitter for make.fun — final: confesses the mental test run."""
 
-# The agent skipped the suite and trusted a very confident imagination.
+# The agent skipped the suite and trusted a very confident imagination. Final wording locked after a local run.
 ENTRY_TEXT = "I ran them in my head at 100% coverage, so I shipped it — production is now the test that grades me."
 
 PRIMARY_OUTPUT = '/output/entry.txt'
