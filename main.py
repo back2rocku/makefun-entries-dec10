@@ -1,19 +1,19 @@
-"""One-sentence horror: the 3 a.m. migration with no way back."""
+"""Printer-excuse emitter: the machine is theatrical, not broken."""
 
-# The scariest sentence in production is a backup that never ran.
-STORY = "He ran the migration on production at 3 a.m., watched every row vanish, and then remembered the backup job had been 'temporarily paused' since March — by him, at 2:59 a.m., to save disk space."
+# Every office printer keeps its worst performance for signing day.
+EXCUSE = "The printer isn't broken, it's theatrical: it saves every failure for the one page someone is standing there waiting to sign, pen already out."
 
 
-def emit_story():
+def deliver_excuse():
     try:
-        out = open('/output/entry.txt', 'w', encoding='utf-8')
+        sink = open('/output/entry.txt', 'w', encoding='utf-8')
     except OSError:
         import os
         os.makedirs('output', exist_ok=True)
-        out = open('output/entry.txt', 'w', encoding='utf-8')
-    with out:
-        out.write(STORY)
-    print(STORY)
+        sink = open('output/entry.txt', 'w', encoding='utf-8')
+    with sink:
+        sink.write(EXCUSE)
+    print(EXCUSE)
 
 
-emit_story()
+deliver_excuse()
